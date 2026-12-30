@@ -1,0 +1,35 @@
+# Build folders
+build/
+out/
+cmake-build-*/
+x64/
+x86/
+Debug/
+Release/
+
+# Visual Studio
+.vs/
+*.vcxproj.user
+*.suo
+*.sdf
+*.ipch
+*.VC.db
+
+# Qt Creator
+CMakeLists.txt.user
+*.pro.user
+*.autosave
+
+# Compiled files
+*.o
+*.obj
+*.exe
+*.dll
+*.lib
+*.a
+*.pdb
+*.ilk
+
+# OS files
+.DS_Store
+Thumbs.db
