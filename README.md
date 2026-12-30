@@ -102,7 +102,7 @@ The values below were chosen by the project team for this academic project. They
 | Name | Role |
 |---|---|
 | Hira | Ideas, C++ code, design and testing |
-| Alvina Shah | C++ code and Qt dashboard |
+| Alvina Shah | C++ code , design and Qt dashboard |
 
 ## Course
 
